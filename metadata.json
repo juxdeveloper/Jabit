@@ -1,0 +1,6 @@
+{
+  "name": "Pulso",
+  "description": "Local-first personal organization, habit tracking, and daily journaling app",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
